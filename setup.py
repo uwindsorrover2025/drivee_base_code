@@ -27,6 +27,8 @@ setup(
         'console_scripts': [
             'ps4_twist_node = diff_drive_can.ps4_twist_node:main',
             'twist_to_can_node = diff_drive_can.twist_to_can_node:main',
+            'remote_gamepad_control = diff_drive_can.remote_gamepad_control:main',
+            'gamepad_status_gui = diff_drive_can.gamepad_status_gui:main',
         ],
     },
 )
